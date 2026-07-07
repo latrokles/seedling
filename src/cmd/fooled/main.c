@@ -58,6 +58,12 @@ typedef struct Fooled {
 String8 __read_file(String8 filepath);
 Fooled __fooled_create(MemoryArena *arena, i32 width, i32 height);
 
+
+void fooled_draw_ui(Fooled *app, Bitmap *screen) {
+  draw_line(
+
+}
+
 void on_step(Runtime *runtime) {
 }
 
