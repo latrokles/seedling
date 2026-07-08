@@ -6,6 +6,7 @@
 #include "draw.h"
 #include "font.h"
 #include "runtime-sdl.c"
+#include "fooled.c"
 
 typedef struct Theme {
   Color background;
@@ -34,18 +35,6 @@ typedef struct DisplayManager {
   Bitmap *line_painter;
 } DisplayManager;
 
-typedef struct Buffer {
-  char **lines;
-  i32 length;
-  i32 capacity;
-  Point position;
-  bool has_changed;
-} Buffer;
-
-Buffer *buffer_create();
-Buffer *buffer_create_from_string(char *s, i32 len);
-void buffer_add_line(Buffer *b, char *line);
-
 typedef struct LineEditor {
   Buffer *buffer;
 } LineEditor;
@@ -60,8 +49,6 @@ Fooled __fooled_create(MemoryArena *arena, i32 width, i32 height);
 
 
 void fooled_draw_ui(Fooled *app, Bitmap *screen) {
-  draw_line(
-
 }
 
 void on_step(Runtime *runtime) {
