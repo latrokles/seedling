@@ -1,0 +1,17 @@
+#!/bin/sh
+
+# script to install dependencies based on osx
+
+PLATFORM=`uname`
+
+if [ "$PLATFORM" = "FreeBSD" ]; then
+   pkg install \
+       json-c  \
+       sdl2    \
+       curl
+   exit 0
+elif [ "$PLATFORM" = "Linux" ]; then
+     echo "TODO"
+elif [ "$PLATFORM" = "Darwin" ]; then
+     brew install json-c sdl2 curl lcov
+endif
